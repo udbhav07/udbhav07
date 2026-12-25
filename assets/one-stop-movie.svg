@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="220" viewBox="0 0 430 220" role="img" aria-label="One Stop Movie (live): My first web project: movie search, watchlists, ratings and recommendations. JavaScript, Firebase, TMDB API" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<style>
+.star{fill:#fff;opacity:.6;animation:twinkle 4s ease-in-out infinite}
+.orbit{offset-rotate:0deg;animation:orbit linear infinite}
+@keyframes twinkle{50%{opacity:.15}}
+@keyframes orbit{from{offset-distance:0%}to{offset-distance:100%}}
+
+@media (prefers-reduced-motion:reduce){*{animation-play-state:paused!important}.count{animation:none!important}}
+</style>
+<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#0b1026"/><stop offset="1" stop-color="#03050d"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffc94d" stop-opacity=".75"/><stop offset="1" stop-color="#ffc94d" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="429" height="219" rx="16" fill="url(#night)" stroke="#232b4d"/>
+<circle cx="189" cy="63" r="0.8" class="star" style="animation-delay:-0.4s"/><circle cx="229" cy="58" r="0.8" class="star" style="animation-delay:-0.1s"/><circle cx="399" cy="54" r="1.2" class="star" style="animation-delay:-1.0s"/><circle cx="112" cy="115" r="0.8" class="star" style="animation-delay:-2.2s"/><circle cx="79" cy="111" r="1.2" class="star" style="animation-delay:-1.8s"/><circle cx="421" cy="151" r="1.2" class="star" style="animation-delay:-1.4s"/><circle cx="219" cy="130" r="1.2" class="star" style="animation-delay:-0.8s"/><circle cx="411" cy="74" r="0.6" class="star" style="animation-delay:-3.6s"/><circle cx="335" cy="182" r="0.8" class="star" style="animation-delay:-3.1s"/><circle cx="97" cy="104" r="0.8" class="star" style="animation-delay:-0.9s"/><circle cx="63" cy="33" r="0.8" class="star" style="animation-delay:-2.8s"/><circle cx="115" cy="64" r="0.6" class="star" style="animation-delay:-0.1s"/><circle cx="128" cy="39" r="1.2" class="star" style="animation-delay:-2.3s"/><circle cx="295" cy="126" r="0.6" class="star" style="animation-delay:-0.8s"/><circle cx="87" cy="26" r="1.2" class="star" style="animation-delay:-2.2s"/><circle cx="81" cy="124" r="0.8" class="star" style="animation-delay:-1.2s"/><circle cx="43" cy="29" r="0.8" class="star" style="animation-delay:-2.2s"/><circle cx="331" cy="128" r="1.2" class="star" style="animation-delay:-0.4s"/><circle cx="186" cy="16" r="1.2" class="star" style="animation-delay:-0.6s"/><circle cx="94" cy="160" r="0.6" class="star" style="animation-delay:-2.7s"/><circle cx="8" cy="13" r="0.6" class="star" style="animation-delay:-3.5s"/>
+<text x="24" y="36" font-size="12" fill="#ffd166" font-family="monospace" letter-spacing="1">PLANET 04 / live</text>
+<text x="24" y="66" font-size="21" fill="#fff" font-weight="700">One Stop Movie</text>
+<circle cx="380" cy="48" r="13" fill="#fb923c"/><circle cx="376" cy="44" r="6" fill="#fff" fill-opacity=".25"/><ellipse cx="380" cy="48" rx="25" ry="8" fill="none" stroke="#b8c1e0" stroke-opacity=".6"/>
+<g class="orbit" style="offset-path:path('M405 48A25 8 0 1 1 355 48A25 8 0 1 1 405 48');animation-duration:7s;animation-delay:-5.6s"><circle r="2.5" fill="#fff"/></g>
+<circle cx="28" cy="93" r="2.5" fill="#fb923c"/>
+<text x="39" y="98" font-size="13.5" fill="#dfe5ff" >My first web project: movie search, watchlists,</text>
+<text x="39" y="117" font-size="13.5" fill="#dfe5ff" >ratings and recommendations.</text>
+<text x="24" y="198" font-size="12" fill="#9aa6d1" font-family="monospace">JavaScript, Firebase, TMDB API</text>
+</svg>
