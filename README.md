@@ -2,7 +2,7 @@
 
 Final-year Computer Science student at IIT (ISM) Dhanbad, graduating in May 2027. I interned at Amazon as a software development engineer in summer 2026.
 
-<p align="center"><a href="https://drive.google.com/drive/folders/19I89XvGGWURJC2st69S8s4A9oWrHM7-r?usp=sharing"><img src="assets/link-resume.svg" height="46" alt="Resume" /></a> <a href="https://udbhavsai.com"><img src="assets/link-portfolio.svg" height="46" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/udbhav-sai-kukkadapu-a36a93287/"><img src="assets/link-linkedin.svg" height="46" alt="LinkedIn" /></a> <a href="mailto:me@udbhavsai.com"><img src="assets/link-email.svg" height="46" alt="Email me@udbhavsai.com" /></a></p>
+<p align="center"><a href="https://drive.google.com/drive/folders/19I89XvGGWURJC2st69S8s4A9oWrHM7-r?usp=sharing"><img src="assets/link-resume.svg" height="36" alt="Resume" /></a> <a href="https://udbhavsai.com"><img src="assets/link-portfolio.svg" height="36" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/udbhav-sai-kukkadapu-a36a93287/"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a> <a href="mailto:me@udbhavsai.com"><img src="assets/link-email.svg" height="36" alt="Email me@udbhavsai.com" /></a></p>
 
 ### Experience
 

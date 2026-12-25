@@ -1,31 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="315" viewBox="0 0 430 315" role="img" aria-label="Job Portal (live): Full-stack hiring platform with separate job seeker and employer accounts. Job seekers search and filter jobs, save them, apply with their resume and track each application&#x27;s status. Employers post jobs, review applicants and track hiring on a dashboard. Resumes are private to the applicant and the employers they applied to. React, Node.js, Express, MongoDB, Tailwind CSS" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="283" viewBox="0 0 430 283" role="img" aria-label="Job Portal (live): Full-stack hiring platform with separate job seeker and employer accounts. Job seekers search and filter jobs, save them, apply with their resume and track each application&#x27;s status. Employers post jobs, review applicants and track hiring on a dashboard. Resumes are private to the applicant and the employers they applied to. React, Node.js, Express, MongoDB, Tailwind CSS" font-family="Helvetica,Arial,sans-serif">
 <style>
-.star{fill:#fff;opacity:.6;animation:twinkle 4s ease-in-out infinite}
-.orbit{offset-rotate:0deg;animation:orbit linear infinite}
-@keyframes twinkle{50%{opacity:.15}}
-@keyframes orbit{from{offset-distance:0%}to{offset-distance:100%}}
-
-@media (prefers-reduced-motion:reduce){*{animation-play-state:paused!important}.count{animation:none!important}}
-</style>
-<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#0b1026"/><stop offset="1" stop-color="#03050d"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#ffc94d" stop-opacity=".75"/><stop offset="1" stop-color="#ffc94d" stop-opacity="0"/></radialGradient></defs>
-<rect x=".5" y=".5" width="429" height="314" rx="16" fill="url(#night)" stroke="#232b4d"/>
-<circle cx="124" cy="99" r="0.6" class="star" style="animation-delay:-2.4s"/><circle cx="374" cy="59" r="0.8" class="star" style="animation-delay:-2.1s"/><circle cx="26" cy="253" r="0.6" class="star" style="animation-delay:-2.6s"/><circle cx="316" cy="262" r="0.6" class="star" style="animation-delay:-0.2s"/><circle cx="177" cy="162" r="1.2" class="star" style="animation-delay:-0.8s"/><circle cx="377" cy="12" r="0.6" class="star" style="animation-delay:-0.0s"/><circle cx="134" cy="145" r="0.6" class="star" style="animation-delay:-1.3s"/><circle cx="179" cy="234" r="1.2" class="star" style="animation-delay:-2.8s"/><circle cx="32" cy="205" r="0.8" class="star" style="animation-delay:-2.8s"/><circle cx="282" cy="238" r="0.6" class="star" style="animation-delay:-0.7s"/><circle cx="214" cy="79" r="0.6" class="star" style="animation-delay:-0.8s"/><circle cx="165" cy="87" r="1.2" class="star" style="animation-delay:-3.3s"/><circle cx="372" cy="12" r="0.8" class="star" style="animation-delay:-2.2s"/><circle cx="279" cy="53" r="0.6" class="star" style="animation-delay:-2.6s"/><circle cx="101" cy="187" r="0.8" class="star" style="animation-delay:-1.5s"/><circle cx="362" cy="27" r="1.2" class="star" style="animation-delay:-2.2s"/><circle cx="257" cy="57" r="0.6" class="star" style="animation-delay:-1.8s"/><circle cx="25" cy="249" r="1.2" class="star" style="animation-delay:-0.9s"/><circle cx="94" cy="26" r="1.2" class="star" style="animation-delay:-2.1s"/><circle cx="215" cy="98" r="0.6" class="star" style="animation-delay:-2.3s"/><circle cx="35" cy="305" r="0.8" class="star" style="animation-delay:-3.2s"/><circle cx="194" cy="110" r="0.6" class="star" style="animation-delay:-2.7s"/><circle cx="18" cy="225" r="0.6" class="star" style="animation-delay:-2.5s"/><circle cx="37" cy="29" r="1.2" class="star" style="animation-delay:-2.6s"/><circle cx="295" cy="193" r="0.8" class="star" style="animation-delay:-3.9s"/><circle cx="66" cy="164" r="0.6" class="star" style="animation-delay:-2.1s"/><circle cx="88" cy="85" r="0.8" class="star" style="animation-delay:-1.8s"/><circle cx="188" cy="137" r="0.8" class="star" style="animation-delay:-1.3s"/><circle cx="67" cy="59" r="1.2" class="star" style="animation-delay:-2.6s"/><circle cx="15" cy="78" r="0.8" class="star" style="animation-delay:-1.2s"/>
-<text x="24" y="36" font-size="12" fill="#ffd166" font-family="monospace" letter-spacing="1">PLANET 02 / live</text>
-<text x="24" y="66" font-size="21" fill="#fff" font-weight="700">Job Portal</text>
-<circle cx="380" cy="48" r="13" fill="#f5d547"/><circle cx="376" cy="44" r="6" fill="#fff" fill-opacity=".25"/><ellipse cx="380" cy="48" rx="25" ry="8" fill="none" stroke="#b8c1e0" stroke-opacity=".6"/>
-<g class="orbit" style="offset-path:path('M405 48A25 8 0 1 1 355 48A25 8 0 1 1 405 48');animation-duration:7s;animation-delay:-2.8s"><circle r="2.5" fill="#fff"/></g>
-<circle cx="28" cy="93" r="2.5" fill="#f5d547"/>
-<text x="39" y="98" font-size="13.5" fill="#dfe5ff" >Full-stack hiring platform with separate job seeker</text>
-<text x="39" y="117" font-size="13.5" fill="#dfe5ff" >and employer accounts.</text>
-<circle cx="28" cy="131" r="2.5" fill="#f5d547"/>
-<text x="39" y="136" font-size="13.5" fill="#dfe5ff" >Job seekers search and filter jobs, save them, apply</text>
-<text x="39" y="155" font-size="13.5" fill="#dfe5ff" >with their resume and track each application&#x27;s status.</text>
-<circle cx="28" cy="169" r="2.5" fill="#f5d547"/>
-<text x="39" y="174" font-size="13.5" fill="#dfe5ff" >Employers post jobs, review applicants and track</text>
-<text x="39" y="193" font-size="13.5" fill="#dfe5ff" >hiring on a dashboard.</text>
-<circle cx="28" cy="207" r="2.5" fill="#f5d547"/>
-<text x="39" y="212" font-size="13.5" fill="#dfe5ff" >Resumes are private to the applicant and the employers</text>
-<text x="39" y="231" font-size="13.5" fill="#dfe5ff" >they applied to.</text>
-<text x="24" y="293" font-size="12" fill="#9aa6d1" font-family="monospace">React, Node.js, Express, MongoDB, Tailwind CSS</text>
+@media (prefers-reduced-motion:reduce){.orbit,.comet{animation-play-state:paused!important}.wall,.roof,.count{animation:none!important}}</style>
+<rect x=".5" y=".5" width="429" height="282" fill="#f5f5f5" stroke="#111"/>
+<text x="24" y="42" font-size="21" fill="#111" font-weight="700">Job Portal</text>
+<text x="406" y="42" font-size="13" fill="#595959" text-anchor="end">live</text>
+<circle cx="27" cy="69" r="2.5" fill="#111"/>
+<text x="39" y="74" font-size="13.5" fill="#111" >Full-stack hiring platform with separate job seeker</text>
+<text x="39" y="93" font-size="13.5" fill="#111" >and employer accounts.</text>
+<circle cx="27" cy="107" r="2.5" fill="#111"/>
+<text x="39" y="112" font-size="13.5" fill="#111" >Job seekers search and filter jobs, save them, apply</text>
+<text x="39" y="131" font-size="13.5" fill="#111" >with their resume and track each application&#x27;s status.</text>
+<circle cx="27" cy="145" r="2.5" fill="#111"/>
+<text x="39" y="150" font-size="13.5" fill="#111" >Employers post jobs, review applicants and track</text>
+<text x="39" y="169" font-size="13.5" fill="#111" >hiring on a dashboard.</text>
+<circle cx="27" cy="183" r="2.5" fill="#111"/>
+<text x="39" y="188" font-size="13.5" fill="#111" >Resumes are private to the applicant and the employers</text>
+<text x="39" y="207" font-size="13.5" fill="#111" >they applied to.</text>
+<text x="24" y="263" font-size="12.5" fill="#595959" >React, Node.js, Express, MongoDB, Tailwind CSS</text>
 </svg>

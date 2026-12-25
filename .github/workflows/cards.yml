@@ -1,7 +1,7 @@
 name: Update README cards
 on:
   schedule:
-    - cron: "30 20 * * *"
+    - cron: "17 */2 * * *"  # every 2 hours; GitHub is busiest on the hour, so not at :00
   workflow_dispatch:
 permissions:
   contents: write

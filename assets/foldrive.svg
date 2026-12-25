@@ -1,31 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="315" viewBox="0 0 430 315" role="img" aria-label="Foldrive (PyPI package): Two-way sync between any local folder and any Google Drive folder from the command line, with auto-sync that can be scheduled per folder. Fault-tolerant, with atomic file writes and checkpointed progress, so an interrupted sync picks up safely on the next run. Customizable safety checks: choose a deletion policy for each side, set mass-delete limits and decide how conflicts are handled. Python, OAuth 2.0, Google Drive API, pytest" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="283" viewBox="0 0 430 283" role="img" aria-label="Foldrive (PyPI package): Two-way sync between any local folder and any Google Drive folder from the command line, with auto-sync that can be scheduled per folder. Fault-tolerant, with atomic file writes and checkpointed progress, so an interrupted sync picks up safely on the next run. Customizable safety checks: choose a deletion policy for each side, set mass-delete limits and decide how conflicts are handled. Python, OAuth 2.0, Google Drive API, pytest" font-family="Helvetica,Arial,sans-serif">
 <style>
-.star{fill:#fff;opacity:.6;animation:twinkle 4s ease-in-out infinite}
-.orbit{offset-rotate:0deg;animation:orbit linear infinite}
-@keyframes twinkle{50%{opacity:.15}}
-@keyframes orbit{from{offset-distance:0%}to{offset-distance:100%}}
-
-@media (prefers-reduced-motion:reduce){*{animation-play-state:paused!important}.count{animation:none!important}}
-</style>
-<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#0b1026"/><stop offset="1" stop-color="#03050d"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#ffc94d" stop-opacity=".75"/><stop offset="1" stop-color="#ffc94d" stop-opacity="0"/></radialGradient></defs>
-<rect x=".5" y=".5" width="429" height="314" rx="16" fill="url(#night)" stroke="#232b4d"/>
-<circle cx="370" cy="200" r="1.2" class="star" style="animation-delay:-2.9s"/><circle cx="384" cy="129" r="0.6" class="star" style="animation-delay:-3.6s"/><circle cx="94" cy="41" r="0.8" class="star" style="animation-delay:-1.7s"/><circle cx="376" cy="92" r="1.2" class="star" style="animation-delay:-2.7s"/><circle cx="102" cy="136" r="0.6" class="star" style="animation-delay:-3.4s"/><circle cx="279" cy="157" r="0.8" class="star" style="animation-delay:-0.1s"/><circle cx="298" cy="276" r="0.8" class="star" style="animation-delay:-3.0s"/><circle cx="69" cy="21" r="1.2" class="star" style="animation-delay:-3.8s"/><circle cx="82" cy="247" r="0.6" class="star" style="animation-delay:-1.2s"/><circle cx="181" cy="205" r="0.6" class="star" style="animation-delay:-1.9s"/><circle cx="225" cy="294" r="0.6" class="star" style="animation-delay:-2.2s"/><circle cx="261" cy="92" r="1.2" class="star" style="animation-delay:-3.7s"/><circle cx="19" cy="162" r="1.2" class="star" style="animation-delay:-0.9s"/><circle cx="254" cy="258" r="1.2" class="star" style="animation-delay:-1.8s"/><circle cx="116" cy="89" r="0.6" class="star" style="animation-delay:-1.4s"/><circle cx="301" cy="216" r="0.8" class="star" style="animation-delay:-3.5s"/><circle cx="210" cy="262" r="0.8" class="star" style="animation-delay:-3.5s"/><circle cx="292" cy="73" r="0.8" class="star" style="animation-delay:-1.6s"/><circle cx="246" cy="155" r="0.6" class="star" style="animation-delay:-0.5s"/><circle cx="9" cy="227" r="0.8" class="star" style="animation-delay:-2.1s"/><circle cx="10" cy="271" r="0.6" class="star" style="animation-delay:-0.6s"/><circle cx="108" cy="174" r="0.6" class="star" style="animation-delay:-2.0s"/><circle cx="272" cy="143" r="1.2" class="star" style="animation-delay:-0.0s"/><circle cx="400" cy="109" r="0.6" class="star" style="animation-delay:-3.5s"/><circle cx="199" cy="286" r="0.8" class="star" style="animation-delay:-0.0s"/><circle cx="361" cy="51" r="0.6" class="star" style="animation-delay:-1.4s"/><circle cx="41" cy="271" r="0.6" class="star" style="animation-delay:-2.2s"/><circle cx="25" cy="216" r="0.8" class="star" style="animation-delay:-0.5s"/><circle cx="276" cy="134" r="0.6" class="star" style="animation-delay:-3.2s"/><circle cx="226" cy="279" r="0.8" class="star" style="animation-delay:-1.9s"/>
-<text x="24" y="36" font-size="12" fill="#ffd166" font-family="monospace" letter-spacing="1">PLANET 01 / PyPI package</text>
-<text x="24" y="66" font-size="21" fill="#fff" font-weight="700">Foldrive</text>
-<circle cx="380" cy="48" r="13" fill="#4b9cd3"/><circle cx="376" cy="44" r="6" fill="#fff" fill-opacity=".25"/><ellipse cx="380" cy="48" rx="25" ry="8" fill="none" stroke="#b8c1e0" stroke-opacity=".6"/>
-<g class="orbit" style="offset-path:path('M405 48A25 8 0 1 1 355 48A25 8 0 1 1 405 48');animation-duration:7s;animation-delay:-1.4s"><circle r="2.5" fill="#fff"/></g>
-<circle cx="28" cy="93" r="2.5" fill="#4b9cd3"/>
-<text x="39" y="98" font-size="13.5" fill="#dfe5ff" >Two-way sync between any local folder and any Google</text>
-<text x="39" y="117" font-size="13.5" fill="#dfe5ff" >Drive folder from the command line, with auto-sync</text>
-<text x="39" y="136" font-size="13.5" fill="#dfe5ff" >that can be scheduled per folder.</text>
-<circle cx="28" cy="150" r="2.5" fill="#4b9cd3"/>
-<text x="39" y="155" font-size="13.5" fill="#dfe5ff" >Fault-tolerant, with atomic file writes and</text>
-<text x="39" y="174" font-size="13.5" fill="#dfe5ff" >checkpointed progress, so an interrupted sync picks up</text>
-<text x="39" y="193" font-size="13.5" fill="#dfe5ff" >safely on the next run.</text>
-<circle cx="28" cy="207" r="2.5" fill="#4b9cd3"/>
-<text x="39" y="212" font-size="13.5" fill="#dfe5ff" >Customizable safety checks: choose a deletion policy</text>
-<text x="39" y="231" font-size="13.5" fill="#dfe5ff" >for each side, set mass-delete limits and decide how</text>
-<text x="39" y="250" font-size="13.5" fill="#dfe5ff" >conflicts are handled.</text>
-<text x="24" y="293" font-size="12" fill="#9aa6d1" font-family="monospace">Python, OAuth 2.0, Google Drive API, pytest</text>
+@media (prefers-reduced-motion:reduce){.orbit,.comet{animation-play-state:paused!important}.wall,.roof,.count{animation:none!important}}</style>
+<rect x=".5" y=".5" width="429" height="282" fill="#f5f5f5" stroke="#111"/>
+<text x="24" y="42" font-size="21" fill="#111" font-weight="700">Foldrive</text>
+<text x="406" y="42" font-size="13" fill="#595959" text-anchor="end">PyPI package</text>
+<circle cx="27" cy="69" r="2.5" fill="#111"/>
+<text x="39" y="74" font-size="13.5" fill="#111" >Two-way sync between any local folder and any Google</text>
+<text x="39" y="93" font-size="13.5" fill="#111" >Drive folder from the command line, with auto-sync</text>
+<text x="39" y="112" font-size="13.5" fill="#111" >that can be scheduled per folder.</text>
+<circle cx="27" cy="126" r="2.5" fill="#111"/>
+<text x="39" y="131" font-size="13.5" fill="#111" >Fault-tolerant, with atomic file writes and</text>
+<text x="39" y="150" font-size="13.5" fill="#111" >checkpointed progress, so an interrupted sync picks up</text>
+<text x="39" y="169" font-size="13.5" fill="#111" >safely on the next run.</text>
+<circle cx="27" cy="183" r="2.5" fill="#111"/>
+<text x="39" y="188" font-size="13.5" fill="#111" >Customizable safety checks: choose a deletion policy</text>
+<text x="39" y="207" font-size="13.5" fill="#111" >for each side, set mass-delete limits and decide how</text>
+<text x="39" y="226" font-size="13.5" fill="#111" >conflicts are handled.</text>
+<text x="24" y="263" font-size="12.5" fill="#595959" >Python, OAuth 2.0, Google Drive API, pytest</text>
 </svg>

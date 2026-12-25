@@ -1,43 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="238" viewBox="0 0 880 238" role="img" aria-label="Amazon, Software Development Engineer Intern: Built an event-driven analytics platform on AWS. Designed it to be fault-tolerant and easy to extend, so new metrics can be added with minimal code changes." font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="Amazon, Software Development Engineer Intern: Built an event-driven analytics platform on AWS. Designed it to be fault-tolerant and easy to extend, so new metrics can be added with minimal code changes." font-family="Helvetica,Arial,sans-serif">
 <style>
-.star{fill:#fff;opacity:.6;animation:twinkle 4s ease-in-out infinite}
-.orbit{offset-rotate:0deg;animation:orbit linear infinite}
-@keyframes twinkle{50%{opacity:.15}}
-@keyframes orbit{from{offset-distance:0%}to{offset-distance:100%}}
-.pulse{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}.chip{animation:chip 5s infinite}@keyframes chip{0%,24%,100%{fill-opacity:.1}10%{fill-opacity:.6}}
-@media (prefers-reduced-motion:reduce){*{animation-play-state:paused!important}.count{animation:none!important}}
-</style>
-<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#0b1026"/><stop offset="1" stop-color="#03050d"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#ffc94d" stop-opacity=".75"/><stop offset="1" stop-color="#ffc94d" stop-opacity="0"/></radialGradient></defs>
-<rect x=".5" y=".5" width="879" height="237" rx="16" fill="url(#night)" stroke="#232b4d"/>
-<circle cx="491" cy="158" r="0.8" class="star" style="animation-delay:-1.4s"/><circle cx="762" cy="96" r="0.6" class="star" style="animation-delay:-0.8s"/><circle cx="774" cy="30" r="0.6" class="star" style="animation-delay:-0.0s"/><circle cx="684" cy="48" r="0.6" class="star" style="animation-delay:-0.6s"/><circle cx="191" cy="54" r="0.8" class="star" style="animation-delay:-2.6s"/><circle cx="778" cy="8" r="0.8" class="star" style="animation-delay:-2.4s"/><circle cx="176" cy="65" r="0.6" class="star" style="animation-delay:-3.8s"/><circle cx="217" cy="197" r="1.2" class="star" style="animation-delay:-0.0s"/><circle cx="619" cy="44" r="0.8" class="star" style="animation-delay:-0.3s"/><circle cx="190" cy="16" r="1.2" class="star" style="animation-delay:-2.5s"/><circle cx="219" cy="62" r="0.6" class="star" style="animation-delay:-0.7s"/><circle cx="735" cy="93" r="0.6" class="star" style="animation-delay:-3.0s"/><circle cx="426" cy="119" r="0.6" class="star" style="animation-delay:-0.5s"/><circle cx="514" cy="74" r="0.6" class="star" style="animation-delay:-3.0s"/><circle cx="417" cy="203" r="0.6" class="star" style="animation-delay:-0.0s"/><circle cx="443" cy="199" r="0.6" class="star" style="animation-delay:-0.4s"/><circle cx="252" cy="54" r="1.2" class="star" style="animation-delay:-1.4s"/><circle cx="194" cy="99" r="1.2" class="star" style="animation-delay:-0.6s"/><circle cx="137" cy="165" r="1.2" class="star" style="animation-delay:-0.0s"/><circle cx="752" cy="198" r="1.2" class="star" style="animation-delay:-0.3s"/><circle cx="736" cy="83" r="1.2" class="star" style="animation-delay:-2.7s"/><circle cx="730" cy="194" r="1.2" class="star" style="animation-delay:-3.0s"/><circle cx="42" cy="50" r="0.6" class="star" style="animation-delay:-1.7s"/><circle cx="831" cy="124" r="1.2" class="star" style="animation-delay:-1.6s"/><circle cx="158" cy="93" r="1.2" class="star" style="animation-delay:-3.4s"/><circle cx="253" cy="25" r="0.8" class="star" style="animation-delay:-0.9s"/><circle cx="443" cy="93" r="0.6" class="star" style="animation-delay:-2.7s"/><circle cx="573" cy="140" r="0.8" class="star" style="animation-delay:-3.0s"/><circle cx="831" cy="136" r="1.2" class="star" style="animation-delay:-0.5s"/><circle cx="290" cy="93" r="0.8" class="star" style="animation-delay:-1.6s"/><circle cx="620" cy="110" r="0.8" class="star" style="animation-delay:-2.6s"/><circle cx="586" cy="228" r="1.2" class="star" style="animation-delay:-3.1s"/><circle cx="548" cy="17" r="0.8" class="star" style="animation-delay:-1.0s"/><circle cx="746" cy="212" r="0.8" class="star" style="animation-delay:-3.4s"/><circle cx="270" cy="171" r="1.2" class="star" style="animation-delay:-2.0s"/><circle cx="240" cy="165" r="1.2" class="star" style="animation-delay:-0.5s"/><circle cx="427" cy="95" r="0.6" class="star" style="animation-delay:-1.3s"/><circle cx="145" cy="124" r="1.2" class="star" style="animation-delay:-3.9s"/><circle cx="758" cy="220" r="1.2" class="star" style="animation-delay:-3.2s"/><circle cx="855" cy="208" r="0.6" class="star" style="animation-delay:-3.4s"/><circle cx="74" cy="174" r="0.6" class="star" style="animation-delay:-3.8s"/><circle cx="274" cy="57" r="0.6" class="star" style="animation-delay:-0.7s"/><circle cx="308" cy="83" r="0.8" class="star" style="animation-delay:-2.8s"/><circle cx="416" cy="177" r="0.6" class="star" style="animation-delay:-0.1s"/><circle cx="750" cy="58" r="1.2" class="star" style="animation-delay:-0.4s"/><circle cx="369" cy="33" r="0.8" class="star" style="animation-delay:-3.1s"/>
-<text x="30" y="42" font-size="12" fill="#ffd166" font-family="monospace" letter-spacing="1">MISSION LOG / MAY TO JULY 2026 / HYDERABAD</text>
-<text x="30" y="80" font-size="28" fill="#fff" font-weight="700">Amazon</text>
-<text x="30" y="104" font-size="15" fill="#b8c1e0" >Software Development Engineer Intern</text>
-<rect x="570" y="26" width="168" height="26" rx="13" fill="#22c55e" fill-opacity=".14" stroke="#22c55e"/><circle class="pulse" cx="588" cy="39" r="4.5" fill="#22c55e"/>
-<text x="600" y="43" font-size="11" fill="#4ade80" font-family="monospace" font-weight="700" letter-spacing="1">MISSION COMPLETE</text>
-<circle cx="800" cy="72" r="22" fill="#fb923c"/><circle cx="793" cy="65" r="10" fill="#fff" fill-opacity=".2"/><ellipse cx="800" cy="72" rx="46" ry="18" fill="none" stroke="#b8c1e0" stroke-opacity=".5" stroke-dasharray="2 4"/>
-<g class="orbit" style="offset-path:path('M846 72A46 18 0 1 1 754 72A46 18 0 1 1 846 72');animation-duration:9s;animation-delay:-0.0s"><path d="M-10-2.5h6v5h-6zM4-2.5h6v5h-6z" fill="#60a5fa"/><rect x="-3" y="-4" width="6" height="8" fill="#fff"/></g>
-<circle cx="35" cy="135" r="3" fill="#fb923c"/>
-<text x="48" y="140" font-size="15" fill="#dfe5ff" >Built an event-driven analytics platform on AWS.</text>
-<circle cx="35" cy="161" r="3" fill="#fb923c"/>
-<text x="48" y="166" font-size="15" fill="#dfe5ff" >Designed it to be fault-tolerant and easy to extend, so new metrics can be added with minimal code changes.</text>
-<rect class="chip" style="animation-delay:0.0s" x="30" y="188" width="94" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="77.0" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">TypeScript</text>
-<rect class="chip" style="animation-delay:0.5s" x="132" y="188" width="73" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="168.5" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">Node.js</text>
-<rect class="chip" style="animation-delay:1.0s" x="213" y="188" width="59" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="242.5" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">React</text>
-<rect class="chip" style="animation-delay:1.5s" x="280" y="188" width="66" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="313.0" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">Lambda</text>
-<rect class="chip" style="animation-delay:2.0s" x="354" y="188" width="101" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="404.5" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">EventBridge</text>
-<rect class="chip" style="animation-delay:2.5s" x="463" y="188" width="45" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="485.5" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">SQS</text>
-<rect class="chip" style="animation-delay:3.0s" x="516" y="188" width="80" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="556.0" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">DynamoDB</text>
-<rect class="chip" style="animation-delay:3.5s" x="604" y="188" width="73" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="640.5" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">Bedrock</text>
-<rect class="chip" style="animation-delay:4.0s" x="685" y="188" width="45" height="28" rx="14" fill="#60a5fa" fill-opacity=".1" stroke="#60a5fa"/>
-<text x="707.5" y="206" font-size="12" fill="#dfe5ff" font-family="monospace" text-anchor="middle">CDK</text>
+@media (prefers-reduced-motion:reduce){.orbit,.comet{animation-play-state:paused!important}.wall,.roof,.count{animation:none!important}}</style>
+<rect x=".5" y=".5" width="879" height="195" fill="#f5f5f5" stroke="#111"/>
+<text x="30" y="48" font-size="26" fill="#111" font-weight="700">Amazon</text>
+<text x="850" y="48" font-size="14" fill="#595959" text-anchor="end">May to July 2026, Hyderabad</text>
+<text x="30" y="73" font-size="15" fill="#111" >Software Development Engineer Intern</text>
+<circle cx="33" cy="105" r="2.5" fill="#111"/>
+<text x="46" y="110" font-size="15" fill="#111" >Built an event-driven analytics platform on AWS.</text>
+<circle cx="33" cy="130" r="2.5" fill="#111"/>
+<text x="46" y="135" font-size="15" fill="#111" >Designed it to be fault-tolerant and easy to extend, so new metrics can be added with minimal code changes.</text>
+<text x="30" y="172" font-size="13" fill="#595959" >TypeScript, Node.js, React, Lambda, EventBridge, SQS, DynamoDB, Bedrock, CDK</text>
 </svg>

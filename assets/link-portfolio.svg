@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="190" height="46" viewBox="0 0 190 46" role="img" aria-label="Portfolio" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
-<style>
-.star{fill:#fff;opacity:.6;animation:twinkle 4s ease-in-out infinite}
-.orbit{offset-rotate:0deg;animation:orbit linear infinite}
-@keyframes twinkle{50%{opacity:.15}}
-@keyframes orbit{from{offset-distance:0%}to{offset-distance:100%}}
-.sheen{transform:translateX(-40px);animation:sheen 5s ease-in-out infinite both}@keyframes sheen{0%{transform:translateX(-40px)}30%,100%{transform:translateX(230px)}}
-@media (prefers-reduced-motion:reduce){*{animation-play-state:paused!important}.count{animation:none!important}}
-</style>
-<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#0b1026"/><stop offset="1" stop-color="#03050d"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#ffc94d" stop-opacity=".75"/><stop offset="1" stop-color="#ffc94d" stop-opacity="0"/></radialGradient></defs>
-<rect x=".5" y=".5" width="189" height="45" rx="16" fill="url(#night)" stroke="#232b4d"/>
-<circle cx="146" cy="29" r="0.6" class="star" style="animation-delay:-0.7s"/>
-<clipPath id="edge"><rect width="190" height="46" rx="16"/></clipPath><rect x="1" y="1" width="188" height="44" rx="15" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-width="1.5"/><g transform="translate(14 13)" fill="none" stroke="#2dd4bf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></g><text x="44" y="28" font-size="14" fill="#fff" font-weight="600">Portfolio</text><g clip-path="url(#edge)"><path class="sheen" style="animation-delay:0.4s" d="M0 0h26l-16 46h-26z" fill="#fff" fill-opacity=".22"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="36" viewBox="0 0 149 36" role="img" aria-label="Portfolio"><rect width="149" height="36" fill="#666"/><g transform="translate(13 10) scale(.8)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="8.5"/><ellipse cx="10" cy="10" rx="3.8" ry="8.5"/><path d="M1.5 10h17"/></g><text x="39" y="22.5" font-family="Verdana,'DejaVu Sans',Arial,sans-serif" font-size="12" font-weight="700" fill="#fff" textLength="95">PORTFOLIO</text></svg>
