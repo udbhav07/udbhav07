@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" aria-label="670 contributions in the last year, 77 active days, busiest day 43" font-family="Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" aria-label="707 contributions in the last year, 79 active days, busiest day 43" font-family="Helvetica,Arial,sans-serif">
 <style>.wall,.roof{animation:7s ease-out var(--wait) infinite both}.wall{animation-name:wall}.roof{animation-name:roof}@keyframes wall{0%,100%{transform:scaleY(0)}24%,93%{transform:none}}@keyframes roof{0%,100%{transform:translateY(var(--tall))}24%,93%{transform:none}}
 @media (prefers-reduced-motion:reduce){.orbit,.comet{animation-play-state:paused!important}.wall,.roof,.count{animation:none!important}}</style>
 <rect x=".5" y=".5" width="879" height="429" fill="#f5f5f5" stroke="#111"/>
-<text x="30" y="62" font-size="34" fill="#111" font-weight="700">670</text>
+<text x="30" y="62" font-size="34" fill="#111" font-weight="700">707</text>
 <text x="30" y="86" font-size="14" fill="#111" >contributions in the last year</text>
-<text x="30" y="118" font-size="14" fill="#595959" >77 active days</text>
+<text x="30" y="118" font-size="14" fill="#595959" >79 active days</text>
 <text x="30" y="138" font-size="14" fill="#595959" >Busiest day: 43</text>
 <path d="M320 62.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M310 67.6l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
@@ -361,12 +361,12 @@
 <path d="M770 358.8l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M790 358.8l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M810 358.8l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
-<path d="M830 358.8l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
+<g style="--tall:55.9px;--wait:2.08s"><g transform="matrix(1 .5556 0 1 821 363.8)"><rect class="wall" y="-55.9" width="9" height="55.9" fill="#535353"/></g><g transform="matrix(1 -.5556 0 1 830 368.8)"><rect class="wall" y="-55.9" width="9" height="55.9" fill="#3c3c3c"/></g><path class="roof" d="M830 302.9l9 5-9 5-9-5z" fill="#747474"/></g>
 <g style="--tall:79.2px;--wait:1.92s"><g transform="matrix(1 .5556 0 1 731 369.4)"><rect class="wall" y="-79.2" width="9" height="79.2" fill="#1e1e1e"/></g><g transform="matrix(1 -.5556 0 1 740 374.4)"><rect class="wall" y="-79.2" width="9" height="79.2" fill="#000"/></g><path class="roof" d="M740 285.2l9 5-9 5-9-5z" fill="#383838"/></g>
 <path d="M760 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M780 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M800 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
-<path d="M820 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
+<g style="--tall:54.6px;--wait:2.08s"><g transform="matrix(1 .5556 0 1 811 369.4)"><rect class="wall" y="-54.6" width="9" height="54.6" fill="#535353"/></g><g transform="matrix(1 -.5556 0 1 820 374.4)"><rect class="wall" y="-54.6" width="9" height="54.6" fill="#3c3c3c"/></g><path class="roof" d="M820 309.8l9 5-9 5-9-5z" fill="#747474"/></g>
 <path d="M750 370.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <g style="--tall:37.1px;--wait:2.00s"><g transform="matrix(1 .5556 0 1 761 375.0)"><rect class="wall" y="-37.1" width="9" height="37.1" fill="#878787"/></g><g transform="matrix(1 -.5556 0 1 770 380.0)"><rect class="wall" y="-37.1" width="9" height="37.1" fill="#686868"/></g><path class="roof" d="M770 332.9l9 5-9 5-9-5z" fill="#adadad"/></g>
 <path d="M790 370.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
