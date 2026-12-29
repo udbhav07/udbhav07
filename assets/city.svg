@@ -366,6 +366,7 @@
 <path d="M760 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M780 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M800 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
+<path d="M820 364.4l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M750 370.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <g style="--tall:37.1px;--wait:2.00s"><g transform="matrix(1 .5556 0 1 761 375.0)"><rect class="wall" y="-37.1" width="9" height="37.1" fill="#878787"/></g><g transform="matrix(1 -.5556 0 1 770 380.0)"><rect class="wall" y="-37.1" width="9" height="37.1" fill="#686868"/></g><path class="roof" d="M770 332.9l9 5-9 5-9-5z" fill="#adadad"/></g>
 <path d="M790 370.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
