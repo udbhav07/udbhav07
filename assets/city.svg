@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" aria-label="713 contributions in the last year, 79 active days, busiest day 43" font-family="Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" aria-label="714 contributions in the last year, 80 active days, busiest day 43" font-family="Helvetica,Arial,sans-serif">
 <style>.wall,.roof{animation:7s ease-out var(--wait) infinite both}.wall{animation-name:wall}.roof{animation-name:roof}@keyframes wall{0%,100%{transform:scaleY(0)}24%,93%{transform:none}}@keyframes roof{0%,100%{transform:translateY(var(--tall))}24%,93%{transform:none}}
 @media (prefers-reduced-motion:reduce){.orbit,.comet{animation-play-state:paused!important}.wall,.roof,.count{animation:none!important}}</style>
 <rect x=".5" y=".5" width="879" height="429" fill="#f5f5f5" stroke="#111"/>
-<text x="30" y="62" font-size="34" fill="#111" font-weight="700">713</text>
+<text x="30" y="62" font-size="34" fill="#111" font-weight="700">714</text>
 <text x="30" y="86" font-size="14" fill="#111" >contributions in the last year</text>
-<text x="30" y="118" font-size="14" fill="#595959" >79 active days</text>
+<text x="30" y="118" font-size="14" fill="#595959" >80 active days</text>
 <text x="30" y="138" font-size="14" fill="#595959" >Busiest day: 43</text>
 <path d="M320 62.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <path d="M310 67.6l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
@@ -370,6 +370,7 @@
 <path d="M750 370.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <g style="--tall:37.1px;--wait:2.00s"><g transform="matrix(1 .5556 0 1 761 375.0)"><rect class="wall" y="-37.1" width="9" height="37.1" fill="#878787"/></g><g transform="matrix(1 -.5556 0 1 770 380.0)"><rect class="wall" y="-37.1" width="9" height="37.1" fill="#686868"/></g><path class="roof" d="M770 332.9l9 5-9 5-9-5z" fill="#adadad"/></g>
 <path d="M790 370.0l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
+<g style="--tall:19.0px;--wait:2.08s"><g transform="matrix(1 .5556 0 1 801 375.0)"><rect class="wall" y="-19.0" width="9" height="19.0" fill="#b8b8b8"/></g><g transform="matrix(1 -.5556 0 1 810 380.0)"><rect class="wall" y="-19.0" width="9" height="19.0" fill="#969696"/></g><path class="roof" d="M810 351.0l9 5-9 5-9-5z" fill="#dcdcdc"/></g>
 <g style="--tall:54.6px;--wait:2.00s"><g transform="matrix(1 .5556 0 1 751 380.6)"><rect class="wall" y="-54.6" width="9" height="54.6" fill="#535353"/></g><g transform="matrix(1 -.5556 0 1 760 385.6)"><rect class="wall" y="-54.6" width="9" height="54.6" fill="#3c3c3c"/></g><path class="roof" d="M760 321.0l9 5-9 5-9-5z" fill="#747474"/></g>
 <g style="--tall:59.5px;--wait:2.04s"><g transform="matrix(1 .5556 0 1 771 380.6)"><rect class="wall" y="-59.5" width="9" height="59.5" fill="#535353"/></g><g transform="matrix(1 -.5556 0 1 780 385.6)"><rect class="wall" y="-59.5" width="9" height="59.5" fill="#3c3c3c"/></g><path class="roof" d="M780 316.1l9 5-9 5-9-5z" fill="#747474"/></g>
 <g style="--tall:42.7px;--wait:2.04s"><g transform="matrix(1 .5556 0 1 761 386.2)"><rect class="wall" y="-42.7" width="9" height="42.7" fill="#878787"/></g><g transform="matrix(1 -.5556 0 1 770 391.2)"><rect class="wall" y="-42.7" width="9" height="42.7" fill="#686868"/></g><path class="roof" d="M770 338.5l9 5-9 5-9-5z" fill="#adadad"/></g>
