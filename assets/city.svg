@@ -376,4 +376,5 @@
 <path d="M800 375.6l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 <g style="--tall:42.7px;--wait:2.04s"><g transform="matrix(1 .5556 0 1 761 386.2)"><rect class="wall" y="-42.7" width="9" height="42.7" fill="#878787"/></g><g transform="matrix(1 -.5556 0 1 770 391.2)"><rect class="wall" y="-42.7" width="9" height="42.7" fill="#686868"/></g><path class="roof" d="M770 338.5l9 5-9 5-9-5z" fill="#adadad"/></g>
 <path d="M790 381.2l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
+<path d="M780 386.8l9 5-9 5-9-5z" fill="#fff" stroke="#bbb"/>
 </svg>
